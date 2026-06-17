@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balreet Kaur — Portfolio</title>
+<meta name="description" content="Balreet Kaur — International Business &amp; Marketing graduate, UNSW Sydney. Strategy, brand, and data-driven case work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.qa.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<!-- ============ NAV ============ -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">BK</a>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header id="top" class="hero">
+  <div class="hero-grid">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-label">International Business &amp; Marketing</span>
+      <span class="eyebrow-dot">·</span>
+      <span class="eyebrow-label">UNSW Sydney</span>
+    </div>
+    <h1 class="hero-title">
+      Balreet Kaur
+    </h1>
+    <p class="hero-tagline">
+      I turn market ambiguity into a plan worth acting on — across brand strategy, consumer behaviour, sustainability, and data-driven decision-making.
+    </p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">View case work</a>
+      <a href="mailto:balreetkaur195@gmail.com" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </div>
+  <div class="hero-meta">
+    <div class="hero-meta-item">
+      <span class="meta-num">11</span>
+      <span class="meta-label">Strategy &amp; brand case studies</span>
+    </div>
+    <div class="hero-meta-item">
+      <span class="meta-num">23</span>
+      <span class="meta-label">Person primary-data study designed solo</span>
+    </div>
+    <div class="hero-meta-item">
+      <span class="meta-num">5</span>
+      <span class="meta-label">Languages spoken</span>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ FILTER + WORK ============ -->
+  <section id="work" class="section">
+    <div class="section-head">
+      <span class="section-eyebrow">Case Files</span>
+      <h2 class="section-title">Selected Work</h2>
+      <p class="section-sub">Academic consulting and marketing case studies, sorted by discipline. Filter to the lens you care about.</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn is-active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="strategy">Strategy &amp; Consulting</button>
+      <button class="filter-btn" data-filter="brand">Brand &amp; Consumer</button>
+      <button class="filter-btn" data-filter="data">Data &amp; Research</button>
+      <button class="filter-btn" data-filter="sustainability">Sustainability</button>
+    </div>
+
+    <div class="case-grid" id="caseGrid">
+
+      <!-- Case 1: Foxconn -->
+      <article class="case-card" data-tags="strategy">
+        <div class="case-card-top">
+          <span class="case-tag tag-strategy">Strategy &amp; Consulting</span>
+          <span class="case-code">MGMT5613</span>
+        </div>
+        <h3 class="case-title">Foxconn × Sharp: Functional Upgrading Post-Acquisition</h3>
+        <p class="case-desc">Analysed Foxconn's $3.8B acquisition of Sharp using Mathews' LLL Framework and the Smile Curve, diagnosing cultural clash between Taiwanese and Japanese management models and recommending a hybrid governance structure.</p>
+        <ul class="case-points">
+          <li>Applied LLL Framework (Linkage–Leverage–Learning) for latecomer-firm internationalisation</li>
+          <li>Identified post-acquisition cultural integration as core risk to value capture</li>
+          <li>Recommended hybrid governance + cross-cultural training programme</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Smile Curve · LLL Framework · M&amp;A Strategy</span>
+        </div>
+      </article>
+
+      <!-- Case 2: Howden Green Fuel -->
+      <article class="case-card" data-tags="strategy sustainability">
+        <div class="case-card-top">
+          <span class="case-tag tag-strategy">Strategy &amp; Consulting</span>
+          <span class="case-code">Capstone</span>
+        </div>
+        <h3 class="case-title">Howden: Green Fuel Bunkering Market Entry, Hong Kong</h3>
+        <p class="case-desc">Strategic market-entry analysis for Howden Speciality's green methanol bunkering insurance line, mapping Hong Kong's structural dependency on Singapore and designing a relationship-led, credibility-first go-to-market roadmap.</p>
+        <ul class="case-points">
+          <li>Sized the global green methanol market against IMO 2023 regulatory lock-in</li>
+          <li>Built a 5-stage client engagement roadmap from advertising to long-term referral</li>
+          <li>Mapped stakeholder risk across bunkering vessels, fuel traders, and cargo lines</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Market Sizing · Stakeholder Mapping · Go-to-Market Strategy</span>
+        </div>
+      </article>
+
+      <!-- Case 3: Daimler Conflict Resolution -->
+      <article class="case-card" data-tags="strategy">
+        <div class="case-card-top">
+          <span class="case-tag tag-strategy">Strategy &amp; Consulting</span>
+          <span class="case-code">Cross-Cultural Mgmt</span>
+        </div>
+        <h3 class="case-title">Daimler: Cross-Cultural Conflict &amp; Digital Ethics</h3>
+        <p class="case-desc">Comparative case analysis of an employee social media controversy at Daimler, applying Hofstede and Trompenaars' cultural dimensions to explain the German-context conflict between personal free speech and corporate brand risk.</p>
+        <ul class="case-points">
+          <li>Applied the AIA Model (Attention–Interpretation–Action) to trace crisis escalation</li>
+          <li>Compared individualism vs. collectivism conflict resolution styles, India vs. Germany</li>
+          <li>Proposed social media governance policy and transformational leadership shift</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Hofstede · Trompenaars · Crisis Communication</span>
+        </div>
+      </article>
+
+      <!-- Case 4: Heineken -->
+      <article class="case-card" data-tags="brand">
+        <div class="case-card-top">
+          <span class="case-tag tag-brand">Brand &amp; Consumer</span>
+          <span class="case-code">Brand Management</span>
+        </div>
+        <h3 class="case-title">Heineken: Reaching the Sober-Curious Generation</h3>
+        <p class="case-desc">Brand audit and marketing-mix redesign addressing declining alcohol consumption among Gen Z. Repositioned Heineken 0.0 as a premium line in its own right rather than a single SKU afterthought.</p>
+        <ul class="case-points">
+          <li>Defined the "Sober Curious Explorer" persona — 18–24, trend-aware, budget-conscious</li>
+          <li>Designed a digital loyalty programme ("Cheers Code") and branded vending placement</li>
+          <li>Rebuilt the brand mantra around quality, connection, and accessible premiumness</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Brand Mantra · Persona Design · Marketing Mix (4Ps)</span>
+        </div>
+      </article>
+
+      <!-- Case 5: Crocs -->
+      <article class="case-card" data-tags="brand sustainability">
+        <div class="case-card-top">
+          <span class="case-tag tag-sustainability">Sustainability</span>
+          <span class="case-code">Elements of Marketing</span>
+        </div>
+        <h3 class="case-title">Crocs Wave: Footwear That Saves the Ocean</h3>
+        <p class="case-desc">Designed a sustainable product innovation concept and #MyEcoStep campaign for Crocs, built from recycled ocean plastic in partnership with Parley Australia, targeting Gen Z's demand for self-expression with ethical impact.</p>
+        <ul class="case-points">
+          <li>Aligned product concept to UN SDGs 13 (Climate), 14 (Life Below Water), 17 (Partnerships)</li>
+          <li>Designed a 6-week campus activation campaign for UNSW launch</li>
+          <li>Identified customisation (Jibbitz) as the key driver of perceived brand ownership</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Product Innovation · UNSDG Strategy · Campaign Design</span>
+        </div>
+      </article>
+
+      <!-- Case 6: IKEA AR -->
+      <article class="case-card" data-tags="brand data">
+        <div class="case-card-top">
+          <span class="case-tag tag-brand">Brand &amp; Consumer</span>
+          <span class="case-code">MARK5800</span>
+        </div>
+        <h3 class="case-title">IKEA AR: From Browsing Doubt to Confident Buying</h3>
+        <p class="case-desc">Storyboarded a consumer journey for an IKEA AR shopping app, applying consumer psychology to convert pre-purchase hesitation into post-purchase loyalty, tied to UN SDG 12 (Responsible Consumption).</p>
+        <ul class="case-points">
+          <li>Mapped the doubt-to-confidence emotional arc in high-involvement furniture purchases</li>
+          <li>Linked AR engagement to gamified, eco-conscious post-purchase rewards</li>
+          <li>Produced a full narrative storyboard pitch for stakeholder buy-in</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Consumer Psychology · AR/UX · Storyboarding</span>
+        </div>
+      </article>
+
+      <!-- Case 7: CBA WellTrack -->
+      <article class="case-card" data-tags="brand data strategy">
+        <div class="case-card-top">
+          <span class="case-tag tag-data">Data &amp; Research</span>
+          <span class="case-code">Forage × CommBank</span>
+        </div>
+        <h3 class="case-title">CommBank WellTrack: Engineering Habitual Use</h3>
+        <p class="case-desc">Designed a three-pillar digital wellbeing feature (progress dashboard, privacy-first recommender, adaptive nudges) to convert one-off awareness into repeat engagement, with a full KPI and experimentation framework.</p>
+        <ul class="case-points">
+          <li>Built a 12-week phased rollout from 1,000-user pilot to full-scale launch</li>
+          <li>Designed two live experiments: onboarding A/B test and nudge-timing multi-armed bandit</li>
+          <li>Mapped KPIs to the VQVC framework (Volume, Quality, Value, Cost) and RACE model</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">RACE Model · A/B Testing · Behavioural Nudges</span>
+        </div>
+      </article>
+
+      <!-- Case 8: Psychological Safety Research -->
+      <article class="case-card" data-tags="data">
+        <div class="case-card-top">
+          <span class="case-tag tag-data">Data &amp; Research</span>
+          <span class="case-code">MGMT5930</span>
+        </div>
+        <h3 class="case-title">Inclusion, Psychological Safety &amp; Innovation: An Original Study</h3>
+        <p class="case-desc">Independently designed, fielded, and analysed a 23-respondent survey testing whether psychological safety mediates the link between inclusive culture and employee innovation — built from the ground up in Qualtrics and R.</p>
+        <ul class="case-points">
+          <li>Both hypotheses supported: inclusion → psych. safety (r=0.529), safety → innovation (r=0.507)</li>
+          <li>All scales exceeded reliability threshold (α &gt; 0.79) across 12 Likert items</li>
+          <li>Identified ceiling effects and under-powered sample as key limitations for future replication</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Survey Design · Reliability Analysis · Mediation Theory</span>
+        </div>
+      </article>
+
+      <!-- Case 9: UNSW Sustainability -->
+      <article class="case-card" data-tags="sustainability data">
+        <div class="case-card-top">
+          <span class="case-tag tag-sustainability">Sustainability</span>
+          <span class="case-code">INFS5700</span>
+        </div>
+        <h3 class="case-title">UNSW Sustainability: A Five-Year Data Audit</h3>
+        <p class="case-desc">Analysed UNSW's 2018–2022 emissions, waste, water, and biodiversity data to evaluate progress against its 2025 net-zero and diversion targets, surfacing where campus performance is on-track versus structurally stuck.</p>
+        <ul class="case-points">
+          <li>Found a 25% emissions reduction since 2018, with Scope 3 the persistent bottleneck</li>
+          <li>Diagnosed a 74.6% waste diversion rate against an 85% 2025 target</li>
+          <li>Recommended smart metering, expanded water reuse, and behaviour-based interventions</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Environmental Data Analysis · Trend Forecasting · Policy Recommendations</span>
+        </div>
+      </article>
+
+      <!-- Case 10: Digital Advertising Industry -->
+      <article class="case-card" data-tags="strategy data">
+        <div class="case-card-top">
+          <span class="case-tag tag-strategy">Strategy &amp; Consulting</span>
+          <span class="case-code">MGMT5601</span>
+        </div>
+        <h3 class="case-title">The Global Digital Advertising Industry: A Structural Analysis</h3>
+        <p class="case-desc">Applied Porter's Five Forces and the Diamond Model to the global digital advertising sector, then ran a cross-country comparative analysis spanning the US, Germany, India, Japan, China, and Brazil.</p>
+        <ul class="case-points">
+          <li>Identified high supplier power (Google, Meta, Amazon) as the dominant structural force</li>
+          <li>Tracked regulatory inflection points 2018–2024 (GDPR, CCPA, DMA) shaping global ad practice</li>
+          <li>Compared market penetration and tech infrastructure across six countries</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">Porter's Five Forces · Diamond Model · PESTLE</span>
+        </div>
+      </article>
+
+      <!-- Case 11: McDonald's India -->
+      <article class="case-card" data-tags="strategy">
+        <div class="case-card-top">
+          <span class="case-tag tag-strategy">Strategy &amp; Consulting</span>
+          <span class="case-code">MGMT5603</span>
+        </div>
+        <h3 class="case-title">McDonald's in India: A Case of Strategic Adaptation</h3>
+        <p class="case-desc">Traced McDonald's 1996–2015 India entry and localisation journey using the 3C's Framework, Strategy Tripod, and Institution-Based View, explaining how a "think global, act local" model built a profitable, culturally-aligned fast-food brand.</p>
+        <ul class="case-points">
+          <li>Mapped a 20-year timeline from joint-venture entry to digital self-service rollout</li>
+          <li>Applied the Strategy Tripod (industry, firm capability, institutions) to explain performance</li>
+          <li>Used Porter's Five Forces to assess long-run profitability against KFC, Domino's, and local chains</li>
+        </ul>
+        <div class="case-footer">
+          <span class="case-frameworks">3C's Framework · Strategy Tripod · Institution-Based View</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section section-about">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="section-eyebrow">About</span>
+        <h2 class="section-title">A bit more context</h2>
+        <p>I'm completing a Master of International Business at UNSW Sydney, specialising in International Marketing, finishing July 2026. My work sits at the intersection of strategy, brand, and data — I like problems that need a framework <em>and</em> a feel for the customer.</p>
+        <p>Before this, I ran customer analytics for a healthcare distributor in Lucknow, managed digital marketing for a global consulting firm, and built a 30+ client nail art business from scratch. I'm currently learning R and applied analytics, and building toward graduate roles in consulting, strategy, and brand management in Australia.</p>
+        <p>Outside of case studies: I paint, crochet, cook (ask me about allergy-safe Indian–Mexican fusion), and I'm slowly working through a long list of K-dramas.</p>
+      </div>
+      <div class="about-facts">
+        <div class="fact-row">
+          <span class="fact-label">Based in</span>
+          <span class="fact-value">Sydney, NSW</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Degree</span>
+          <span class="fact-value">Master of International Business (Int'l Marketing)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Graduating</span>
+          <span class="fact-value">July 2026</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Languages</span>
+          <span class="fact-value">English, Hindi, Punjabi, German (A1), Korean &amp; Spanish (basic)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Tools</span>
+          <span class="fact-value">Canva, Excel, R (learning), Google Workspace</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section">
+    <div class="section-head">
+      <span class="section-eyebrow">Track Record</span>
+      <h2 class="section-title">Experience</h2>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-date">2024 — Present</div>
+        <div class="timeline-content">
+          <h3>Nail Artist — Freelance, India</h3>
+          <p>Built and ran a 30+ recurring client business end-to-end: service delivery, scheduling, payments, and client relationships, entirely self-managed alongside study.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">2023</div>
+        <div class="timeline-content">
+          <h3>Relationship Management Intern — DN Associates, Lucknow</h3>
+          <p>Ran direct customer feedback calls across a B2B/B2C pharmaceutical distribution base, analysing sales and behaviour data to support basic customer segmentation and surface high-value accounts.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">2022</div>
+        <div class="timeline-content">
+          <h3>Media Marketing Intern — IFORTIS Worldwide, Lucknow</h3>
+          <p>Owned day-to-day social channel posting and analytics for a global digital consulting firm, designing campaign concepts and visual assets to grow engagement and online presence.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">Ongoing</div>
+        <div class="timeline-content">
+          <h3>Services Coordinator — Mood Indigo, IIT Bombay (Lucknow Chapter)</h3>
+          <p>Coordinated logistics and stakeholder communication for Asia's largest student cultural festival, delivering daily work orders to deadline in a high-paced volunteer environment.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section section-skills">
+    <div class="section-head">
+      <span class="section-eyebrow">Toolkit</span>
+      <h2 class="section-title">Skills &amp; Frameworks</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-block">
+        <h3>Strategic Frameworks</h3>
+        <p>Porter's Five Forces · Diamond Model · LLL Framework · Smile Curve · Hofstede &amp; Trompenaars · RACE Model · PESTLE</p>
+      </div>
+      <div class="skill-block">
+        <h3>Marketing &amp; Brand</h3>
+        <p>Brand audits · Persona development · Marketing mix (4Ps) · Campaign design · Consumer behaviour analysis</p>
+      </div>
+      <div class="skill-block">
+        <h3>Data &amp; Research</h3>
+        <p>Survey design (Qualtrics) · Reliability &amp; correlation analysis · R &amp; RStudio (learning) · Excel · Google Data Analytics (in progress)</p>
+      </div>
+      <div class="skill-block">
+        <h3>Tools</h3>
+        <p>Canva · Microsoft Excel · Google Workspace · Social media management platforms</p>
+      </div>
+      <div class="skill-block">
+        <h3>Languages</h3>
+        <p>English (fluent) · Hindi (native) · Punjabi (fluent) · German (A1) · Basic Korean &amp; Spanish</p>
+      </div>
+      <div class="skill-block">
+        <h3>Achievements</h3>
+        <p>National Insurance SA Academic Achievement Award · 2nd Prize, Intercollege Debate (50+ participants) · National Commerce Olympiad participant</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section section-contact">
+    <div class="contact-inner">
+      <span class="section-eyebrow">Get in touch</span>
+      <h2 class="contact-title">Let's talk about<br>your next hire.</h2>
+      <p class="contact-sub">Open to graduate programs, internships, and full-time roles in strategy, consulting, and brand management across Australia.</p>
+      <div class="contact-links">
+        <a href="mailto:balreetkaur195@gmail.com" class="contact-link">
+          <span class="contact-link-label">Email</span>
+          <span class="contact-link-value">balreetkaur195@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/balreet-kaur-029b00239" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-link-label">LinkedIn</span>
+          <span class="contact-link-value">/in/balreet-kaur-029b00239</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© 2026 Balreet Kaur</span>
+  <span>Sydney, Australia</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
